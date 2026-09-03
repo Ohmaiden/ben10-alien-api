@@ -13,7 +13,13 @@ for alien in aliens_data:
     aliens.append(Alien(**alien))
     
 @app.get("/aliens")
-def get_all_aliens():
+def get_all_aliens(series: str | None = None):
+    if series:
+        matches = []
+        for alien in aliens:
+            if alien.series.lower() == series.lower():
+                matches.append(alien)
+        return matches
     return aliens
 
 @app.get("/aliens/random")
