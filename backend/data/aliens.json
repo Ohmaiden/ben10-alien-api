@@ -146,5 +146,89 @@
     "home_planet": "Born in cosmic storms, no fixed homeworld",
     "powers": ["giant size", "cosmic ray blast", "immense strength"],
     "series": "Classic Series"
+  },
+  {
+    "name": "Swampfire",
+    "alien_type": "Methanosian",
+    "home_planet": "Methanos",
+    "powers": ["fire manipulation", "plant regeneration", "corrosive spores"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Echo Echo",
+    "alien_type": "Sonorosian",
+    "home_planet": "Sonorosia",
+    "powers": ["sonic scream", "self duplication", "sound wave manipulation"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Humungousaur",
+    "alien_type": "Vaxasaurian",
+    "home_planet": "Terradino",
+    "powers": ["size growth", "super strength", "tail club"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Jetray",
+    "alien_type": "Aerophibian",
+    "home_planet": "Aeropela",
+    "powers": ["flight", "neurotoxin beam", "underwater breathing"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Big Chill",
+    "alien_type": "Necrofriggian",
+    "home_planet": "Kylmyys",
+    "powers": ["intangibility", "flight", "freezing touch"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Chromastone",
+    "alien_type": "Crystalsapien",
+    "home_planet": "Petropia",
+    "powers": ["light absorption", "energy beam projection", "crystalline durability"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Brainstorm",
+    "alien_type": "Cerebrocrustacean",
+    "home_planet": "Encephalonus IV",
+    "powers": ["super intelligence", "electric brain spikes", "durable exoskeleton"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Spidermonkey",
+    "alien_type": "Arachnichimp",
+    "home_planet": "Aranhascimmia",
+    "powers": ["wall climbing", "web shooting", "enhanced agility"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Goop",
+    "alien_type": "Polymorph",
+    "home_planet": "Viscosia",
+    "powers": ["shapeshifting", "acid corrosion", "near indestructible body"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Alien X",
+    "alien_type": "Celestialsapien",
+    "home_planet": "Forge of Creation",
+    "powers": ["reality manipulation", "time stop", "near omnipotence"],
+    "series": "Alien Force"
+  },
+   {
+    "name": "Lodestar",
+    "alien_type": "Biosovortian",
+    "home_planet": "Biosovort",
+    "powers": ["magnetism control", "metal manipulation", "magnetic flight"],
+    "series": "Alien Force"
+  },
+  {
+    "name": "Rath",
+    "alien_type": "Appoplexian",
+    "home_planet": "Appoplexia",
+    "powers": ["super strength", "retractable claws", "powerful roar"],
+    "series": "Alien Force"
   }
 ]
