@@ -25,4 +25,8 @@ def get_alien_by_name(name: str):
     for alien in aliens:
         if alien.name.lower() == name.lower():
             return alien
+        if alien.also_known_as:
+            for alt_name in alien.also_known_as:
+                if alt_name.lower() == name.lower():
+                    return alien
     raise HTTPException(status_code=404, detail="Alien not found")

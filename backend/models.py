@@ -5,6 +5,8 @@ class Alien(BaseModel):
     alien_type: str
     home_planet: str
     powers: list[str]
+    series: str
+    also_known_as: list[str] | None = None
     
 if __name__ == "__main__":
     test = Alien(

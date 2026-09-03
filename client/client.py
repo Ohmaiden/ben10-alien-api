@@ -36,6 +36,9 @@ def show_alien_by_name(name):
     else:
         alien = response.json()
         print(alien["name"])
+        if alien.get("also_known_as"):
+            print("Also known as:", ", ".join(alien["also_known_as"]))
+        
         print(alien["alien_type"])
         print(alien["home_planet"])
         print(alien["powers"])
