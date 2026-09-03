@@ -3,13 +3,22 @@ import requests
 BASE_URL = "http://127.0.0.1:8000"
 
 def show_all_aliens():
-    response = requests.get(f"{BASE_URL}/aliens")
+        
+    try:
+        response = requests.get(f"{BASE_URL}/aliens")
+    except requests.exceptions.ConnectionError:
+        print("Could not connect to the server. Is it running?")
+        return
     aliens = response.json()
     for alien in aliens:
         print(alien["name"])
-        
+            
 def show_random_alien():
-    response = requests.get(f"{BASE_URL}/aliens/random")
+    try:    
+        response = requests.get(f"{BASE_URL}/aliens/random")
+    except requests.exceptions.ConnectionError:
+        print("Could not connect to the server. Is it running?")
+        return
     alien = response.json()
     print(alien["name"])
     print(alien["alien_type"])
@@ -17,7 +26,11 @@ def show_random_alien():
     print(alien["powers"])
                
 def show_alien_by_name(name):
-    response = requests.get(f"{BASE_URL}/aliens/{name}")
+    try:
+        response = requests.get(f"{BASE_URL}/aliens/{name}")
+    except requests.exceptions.ConnectionError:
+        print("Could not connect to the server. Is it running?")
+        return 
     if response.status_code == 404:
         print(f"Alien '{name}' not found")
     else:
